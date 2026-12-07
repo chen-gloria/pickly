@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-08-13T14:16:04.379Z",
-  "updatedAt": "2026-12-06T00:53:52.284Z",
+  "updatedAt": "2026-12-07T01:07:59.505Z",
   "products": {
     "woolworths|1kg-2kg-9kg-chicken-family-herb-homestyle-onion-roast-steggles-stuffed-whole|1000g+2000g+2900g": {
       "key": "woolworths|1kg-2kg-9kg-chicken-family-herb-homestyle-onion-roast-steggles-stuffed-whole|1000g+2000g+2900g",
@@ -6395,6 +6395,13 @@
           "votes": 50,
           "kind": "40% OFF",
           "url": "https://www.ozbargain.com.au/node/981534"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 8.4,
+          "votes": 71,
+          "kind": "40% OFF",
+          "url": "https://www.ozbargain.com.au/node/987654"
         }
       ]
     },
@@ -20240,6 +20247,13 @@
           "votes": 55,
           "kind": "DEAL",
           "url": "https://www.ozbargain.com.au/node/987109"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 4.25,
+          "votes": 57,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/987109"
         }
       ]
     },
@@ -22324,6 +22338,13 @@
         },
         {
           "date": "2026-12-06",
+          "price": 10,
+          "votes": 45,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/986704"
+        },
+        {
+          "date": "2026-12-07",
           "price": 10,
           "votes": 45,
           "kind": "DEAL",
@@ -37995,6 +38016,13 @@
           "votes": 114,
           "kind": "DEAL",
           "url": "https://www.ozbargain.com.au/node/981666"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 14.99,
+          "votes": 114,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/981666"
         }
       ]
     },
@@ -39653,6 +39681,13 @@
         },
         {
           "date": "2026-12-06",
+          "price": 15.99,
+          "votes": 42,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/981810"
+        },
+        {
+          "date": "2026-12-07",
           "price": 15.99,
           "votes": 42,
           "kind": "DEAL",
@@ -42309,6 +42344,13 @@
           "votes": 76,
           "kind": "DEAL",
           "url": "https://www.ozbargain.com.au/node/983250"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 29.99,
+          "votes": 76,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/983250"
         }
       ]
     },
@@ -44645,6 +44687,13 @@
           "votes": 65,
           "kind": "10% OFF",
           "url": "https://www.ozbargain.com.au/node/984692"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 10,
+          "votes": 65,
+          "kind": "10% OFF",
+          "url": "https://www.ozbargain.com.au/node/984692"
         }
       ]
     },
@@ -45238,6 +45287,13 @@
           "votes": 153,
           "kind": "DEAL",
           "url": "https://www.ozbargain.com.au/node/985067"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 2,
+          "votes": 153,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/985067"
         }
       ]
     },
@@ -45339,6 +45395,13 @@
         },
         {
           "date": "2026-12-06",
+          "price": 199,
+          "votes": 76,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/985132"
+        },
+        {
+          "date": "2026-12-07",
           "price": 199,
           "votes": 76,
           "kind": "DEAL",
@@ -45734,6 +45797,13 @@
         },
         {
           "date": "2026-12-06",
+          "price": 29.99,
+          "votes": 67,
+          "kind": "51% OFF",
+          "url": "https://www.ozbargain.com.au/node/985296"
+        },
+        {
+          "date": "2026-12-07",
           "price": 29.99,
           "votes": 67,
           "kind": "51% OFF",
@@ -46326,6 +46396,13 @@
           "votes": 41,
           "kind": "DEAL",
           "url": "https://www.ozbargain.com.au/node/985499"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 48,
+          "votes": 41,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/985499"
         }
       ]
     },
@@ -46527,6 +46604,13 @@
         },
         {
           "date": "2026-12-06",
+          "price": 57.99,
+          "votes": 30,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/984928"
+        },
+        {
+          "date": "2026-12-07",
           "price": 57.99,
           "votes": 30,
           "kind": "DEAL",
@@ -47085,6 +47169,13 @@
           "votes": 39,
           "kind": "DEAL",
           "url": "https://www.ozbargain.com.au/node/985858"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 129,
+          "votes": 39,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/985858"
         }
       ]
     },
@@ -47326,6 +47417,13 @@
           "votes": 49,
           "kind": "DEAL",
           "url": "https://www.ozbargain.com.au/node/986219"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 14.99,
+          "votes": 49,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/986219"
         }
       ]
     },
@@ -47418,6 +47516,13 @@
           "votes": 153,
           "kind": "DEAL",
           "url": "https://www.ozbargain.com.au/node/986486"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 22.65,
+          "votes": 153,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/986486"
         }
       ]
     },
@@ -47474,6 +47579,13 @@
         },
         {
           "date": "2026-12-06",
+          "price": 99,
+          "votes": 115,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/986415"
+        },
+        {
+          "date": "2026-12-07",
           "price": 99,
           "votes": 115,
           "kind": "DEAL",
@@ -47829,6 +47941,13 @@
           "votes": 39,
           "kind": "GIFT CARD",
           "url": "https://www.ozbargain.com.au/node/986368"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 599,
+          "votes": 39,
+          "kind": "GIFT CARD",
+          "url": "https://www.ozbargain.com.au/node/986368"
         }
       ]
     },
@@ -47950,6 +48069,13 @@
           "votes": 66,
           "kind": "DEAL",
           "url": "https://www.ozbargain.com.au/node/987412"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 499,
+          "votes": 67,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/987412"
         }
       ]
     },
@@ -48027,6 +48153,13 @@
           "votes": 76,
           "kind": "DEAL",
           "url": "https://www.ozbargain.com.au/node/986802"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 879.2,
+          "votes": 76,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/986802"
         }
       ]
     },
@@ -48077,6 +48210,13 @@
         },
         {
           "date": "2026-12-06",
+          "price": 35.16,
+          "votes": 93,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/986859"
+        },
+        {
+          "date": "2026-12-07",
           "price": 35.16,
           "votes": 93,
           "kind": "DEAL",
@@ -48176,6 +48316,13 @@
           "votes": 56,
           "kind": "½ PRICE",
           "url": "https://www.ozbargain.com.au/node/986633"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 12.5,
+          "votes": 56,
+          "kind": "½ PRICE",
+          "url": "https://www.ozbargain.com.au/node/986633"
         }
       ]
     },
@@ -48247,6 +48394,13 @@
           "votes": 177,
           "kind": "DEAL",
           "url": "https://www.ozbargain.com.au/node/986901"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 14.99,
+          "votes": 178,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/986901"
         }
       ]
     },
@@ -48284,6 +48438,13 @@
         },
         {
           "date": "2026-12-06",
+          "price": 0,
+          "votes": 76,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/986959"
+        },
+        {
+          "date": "2026-12-07",
           "price": 0,
           "votes": 76,
           "kind": "DEAL",
@@ -48404,6 +48565,13 @@
           "votes": 78,
           "kind": "REWARDS",
           "url": "https://www.ozbargain.com.au/node/986924"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1,
+          "votes": 78,
+          "kind": "REWARDS",
+          "url": "https://www.ozbargain.com.au/node/986924"
         }
       ]
     },
@@ -48498,6 +48666,13 @@
           "votes": 100,
           "kind": "DEAL",
           "url": "https://www.ozbargain.com.au/node/987095"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 949.52,
+          "votes": 101,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/987095"
         }
       ]
     },
@@ -48533,6 +48708,13 @@
         },
         {
           "date": "2026-12-06",
+          "price": 5.5,
+          "votes": 71,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/987153"
+        },
+        {
+          "date": "2026-12-07",
           "price": 5.5,
           "votes": 71,
           "kind": "DEAL",
@@ -48573,6 +48755,13 @@
           "votes": 44,
           "kind": "DEAL",
           "url": "https://www.ozbargain.com.au/node/987067"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 10,
+          "votes": 44,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/987067"
         }
       ]
     },
@@ -48605,6 +48794,13 @@
           "votes": 117,
           "kind": "DEAL",
           "url": "https://www.ozbargain.com.au/node/987432"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 749,
+          "votes": 120,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/987432"
         }
       ]
     },
@@ -48634,6 +48830,13 @@
         },
         {
           "date": "2026-12-06",
+          "price": 30,
+          "votes": 83,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/987424"
+        },
+        {
+          "date": "2026-12-07",
           "price": 30,
           "votes": 83,
           "kind": "DEAL",
@@ -48698,6 +48901,13 @@
           "votes": 40,
           "kind": "½ PRICE",
           "url": "https://www.ozbargain.com.au/node/987417"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 10,
+          "votes": 42,
+          "kind": "½ PRICE",
+          "url": "https://www.ozbargain.com.au/node/987417"
         }
       ]
     },
@@ -48733,6 +48943,13 @@
           "votes": 56,
           "kind": "½ PRICE",
           "url": "https://www.ozbargain.com.au/node/987322"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 2,
+          "votes": 58,
+          "kind": "½ PRICE",
+          "url": "https://www.ozbargain.com.au/node/987322"
         }
       ]
     },
@@ -48760,6 +48977,13 @@
           "votes": 120,
           "kind": "DEAL",
           "url": "https://www.ozbargain.com.au/node/987547"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 34.5,
+          "votes": 162,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/987547"
         }
       ]
     },
@@ -48784,6 +49008,13 @@
           "votes": 58,
           "kind": "DEAL",
           "url": "https://www.ozbargain.com.au/node/987568"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 54.32,
+          "votes": 71,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/987568"
         }
       ]
     },
@@ -48806,6 +49037,13 @@
           "date": "2026-12-06",
           "price": 479,
           "votes": 31,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/987485"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 479,
+          "votes": 32,
           "kind": "DEAL",
           "url": "https://www.ozbargain.com.au/node/987485"
         }
@@ -48836,6 +49074,166 @@
           "votes": 35,
           "kind": "DEAL",
           "url": "https://www.ozbargain.com.au/node/987517"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 117,
+          "votes": 36,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/987517"
+        }
+      ]
+    },
+    "waterdropebayau|delivered-filter-osmosis-reverse-system-tankless-water-waterdrop-x8": {
+      "key": "waterdropebayau|delivered-filter-osmosis-reverse-system-tankless-water-waterdrop-x8",
+      "store": "waterdropebayau",
+      "storeLabel": "Waterdrop eBay AU",
+      "tokens": [
+        "delivered",
+        "filter",
+        "osmosis",
+        "reverse",
+        "system",
+        "tankless",
+        "water",
+        "waterdrop",
+        "x8"
+      ],
+      "sizes": [],
+      "title": "Waterdrop X8 Tankless Reverse Osmosis Water Filter System (800GPD, AU Version, New Other) $399.20 Delivered",
+      "observations": [
+        {
+          "date": "2026-12-07",
+          "price": 399.2,
+          "votes": 32,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/987695"
+        }
+      ]
+    },
+    "bcf|armbar-cut-gerber-multi-orange-slim-tool": {
+      "key": "bcf|armbar-cut-gerber-multi-orange-slim-tool",
+      "store": "bcf",
+      "storeLabel": "BCF",
+      "tokens": [
+        "armbar",
+        "cut",
+        "gerber",
+        "multi",
+        "orange",
+        "slim",
+        "tool"
+      ],
+      "sizes": [],
+      "title": "Gerber Armbar Slim Cut Orange Multi-Tool $30 (C&C/In-Store Only)",
+      "observations": [
+        {
+          "date": "2026-12-07",
+          "price": 30,
+          "votes": 32,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/987659"
+        }
+      ]
+    },
+    "amazonau|chips-grain-smiths-sunbites-thins-waves": {
+      "key": "amazonau|chips-grain-smiths-sunbites-thins-waves",
+      "store": "amazonau",
+      "storeLabel": "Amazon AU",
+      "tokens": [
+        "chips",
+        "grain",
+        "smiths",
+        "sunbites",
+        "thins",
+        "waves"
+      ],
+      "sizes": [],
+      "title": "Smith's, Thins & Sunbites Grain Waves Chips from $2.50 + Delivery ($0 Prime/$59 Spend)",
+      "observations": [
+        {
+          "date": "2026-12-07",
+          "price": 2.5,
+          "votes": 81,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/987622"
+        }
+      ]
+    },
+    "amazonau|advanced-brush-clean-delivered-heads-io-oral": {
+      "key": "amazonau|advanced-brush-clean-delivered-heads-io-oral",
+      "store": "amazonau",
+      "storeLabel": "Amazon AU",
+      "tokens": [
+        "advanced",
+        "brush",
+        "clean",
+        "delivered",
+        "heads",
+        "io",
+        "oral"
+      ],
+      "sizes": [],
+      "title": "Oral-B iO Advanced Clean Brush Heads 8-Pack $64 ($54 with UBank) Delivered",
+      "observations": [
+        {
+          "date": "2026-12-07",
+          "price": 64,
+          "votes": 31,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/987675"
+        }
+      ]
+    },
+    "sonyebayexclwatasnt|400mm-70mm-delivered-f2-f4-fe-gm-sony": {
+      "key": "sonyebayexclwatasnt|400mm-70mm-delivered-f2-f4-fe-gm-sony",
+      "store": "sonyebayexclwatasnt",
+      "storeLabel": "Sony eBay (Excl. WA, TAS, NT)",
+      "tokens": [
+        "400mm",
+        "70mm",
+        "delivered",
+        "f2",
+        "f4",
+        "fe",
+        "gm",
+        "sony"
+      ],
+      "sizes": [],
+      "title": "[Box Damaged] Sony 100-400mm F4.5 GM $4193.10, Sony FE 28-70mm F2 GM $3103.20 Delivered",
+      "observations": [
+        {
+          "date": "2026-12-07",
+          "price": 4193.1,
+          "votes": 46,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/987627"
+        }
+      ]
+    },
+    "woolworths|brownie-caramel-connoisseur-cream-ice-vanilla|4pk": {
+      "key": "woolworths|brownie-caramel-connoisseur-cream-ice-vanilla|4pk",
+      "store": "woolworths",
+      "storeLabel": "Woolworths",
+      "tokens": [
+        "brownie",
+        "caramel",
+        "connoisseur",
+        "cream",
+        "ice",
+        "vanilla"
+      ],
+      "sizes": [
+        "4pk"
+      ],
+      "title": "Connoisseur Vanilla Caramel Brownie Ice Cream 4 Pack $6 (Was $12)",
+      "observations": [
+        {
+          "date": "2026-12-07",
+          "price": 6,
+          "votes": 34,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/987631"
         }
       ]
     }
