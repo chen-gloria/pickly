@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-08-13T14:16:04.379Z",
-  "updatedAt": "2026-12-17T00:52:38.985Z",
+  "updatedAt": "2026-12-17T22:44:31.902Z",
   "products": {
     "woolworths|1kg-2kg-9kg-chicken-family-herb-homestyle-onion-roast-steggles-stuffed-whole|1000g+2000g+2900g": {
       "key": "woolworths|1kg-2kg-9kg-chicken-family-herb-homestyle-onion-roast-steggles-stuffed-whole|1000g+2000g+2900g",
@@ -52891,6 +52891,13 @@
           "votes": 41,
           "kind": "DEAL",
           "url": "https://www.ozbargain.com.au/node/989075"
+        },
+        {
+          "date": "2026-12-17",
+          "price": 29.99,
+          "votes": 63,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/989075"
         }
       ]
     },
@@ -53113,6 +53120,89 @@
           "votes": 30,
           "kind": "DEAL",
           "url": "https://www.ozbargain.com.au/node/986866"
+        }
+      ]
+    },
+    "lgeducationstore|4k-c6-coupon-delivered-evo-lg-oled-quiz-smart-tv": {
+      "key": "lgeducationstore|4k-c6-coupon-delivered-evo-lg-oled-quiz-smart-tv",
+      "store": "lgeducationstore",
+      "storeLabel": "LG Education Store",
+      "tokens": [
+        "4k",
+        "c6",
+        "coupon",
+        "delivered",
+        "evo",
+        "lg",
+        "oled",
+        "quiz",
+        "smart",
+        "tv"
+      ],
+      "sizes": [],
+      "title": "LG C6 77\" 4K OLED evo Smart TV (2026, OLED77C6PSA) $3,131.46 Delivered with 10% Quiz Coupon",
+      "observations": [
+        {
+          "date": "2026-12-17",
+          "price": 3131.46,
+          "votes": 70,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/989353"
+        }
+      ]
+    },
+    "domanye|4k-c8l-google-led-mini-premium-sqd-tcl-tv-uhd": {
+      "key": "domanye|4k-c8l-google-led-mini-premium-sqd-tcl-tv-uhd",
+      "store": "domanye",
+      "storeLabel": "Domanye",
+      "tokens": [
+        "4k",
+        "c8l",
+        "google",
+        "led",
+        "mini",
+        "premium",
+        "sqd",
+        "tcl",
+        "tv",
+        "uhd"
+      ],
+      "sizes": [],
+      "title": "TCL 85\" C8L Premium UHD SQD-Mini LED 4K Google TV $2887 + Delivery ($0 C&C/In-Store)",
+      "observations": [
+        {
+          "date": "2026-12-17",
+          "price": 2887,
+          "votes": 46,
+          "kind": "DEAL",
+          "url": "https://www.ozbargain.com.au/node/989354"
+        }
+      ]
+    },
+    "airjocoffeeroasters|1kg-airjo-bag-coffee-express-free-shipping|1000g": {
+      "key": "airjocoffeeroasters|1kg-airjo-bag-coffee-express-free-shipping|1000g",
+      "store": "airjocoffeeroasters",
+      "storeLabel": "Airjo Coffee Roasters",
+      "tokens": [
+        "1kg",
+        "airjo",
+        "bag",
+        "coffee",
+        "express",
+        "free",
+        "shipping"
+      ],
+      "sizes": [
+        "1000g"
+      ],
+      "title": "AIRJO Coffee Bag 1kg $39 & Free Express Shipping",
+      "observations": [
+        {
+          "date": "2026-12-17",
+          "price": 39,
+          "votes": 30,
+          "kind": "FREE",
+          "url": "https://www.ozbargain.com.au/node/987764"
         }
       ]
     }
